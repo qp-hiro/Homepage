@@ -122,12 +122,16 @@
          ════════════════════════════════════════════════════════════ -->
     <section class="hero">
 
-        <!-- ► EDIT: hero background slideshow images (rotate every 7s) -->
+        <!-- Hero background slideshow images (rotate every 7s).
+             Add / remove images in the Hero/ folder; build_hero.py regenerates
+             this block on push. -->
         <div class="hero-bg" aria-hidden="true">
-            <img src="https://lh3.googleusercontent.com/d/1HwHNMH3iIJZEBZByImbqWEr1rYc4lCPx" class="hero-bg__img is-active" alt="">
-            <img src="https://lh3.googleusercontent.com/d/1IHtE2kUWjXD9sMAgaawyQXPuxrGbZaVh" class="hero-bg__img" alt="">
-            <img src="https://lh3.googleusercontent.com/d/1Y96D81uLq707sGF1LZr2nEi8DwchITOq" class="hero-bg__img" alt="">
-            <img src="https://lh3.googleusercontent.com/d/1rxPZswYmU1gi2_4rwbsptQi_EyvAPC3T" class="hero-bg__img" alt="">
+            <!-- HERO:AUTO:BEGIN -->
+            <img src="Hero/Still.png" class="hero-bg__img is-active" alt="" loading="eager">
+            <img src="Hero/SystemImage2.png" class="hero-bg__img" alt="" loading="eager">
+            <img src="Hero/%E5%85%89%E3%82%8B%E5%89%A3.png" class="hero-bg__img" alt="" loading="eager">
+            <img src="Hero/%E5%9B%B31.png" class="hero-bg__img" alt="" loading="eager">
+            <!-- HERO:AUTO:END -->
             <div class="hero-bg__veil"></div>
             <div class="hero-bg__grain"></div>
         </div>
@@ -404,7 +408,11 @@
             <!-- WORKS:AUTO:BEGIN -->
             <a class="cascade__item" href="works/work4-details.html" data-reveal>
                 <div class="cascade__media">
-                    <img src="works/img/work4/main-image.jpg" alt="">
+                    <div class="cascade__slides" data-slides>
+                        <img class="is-active" src="works/img/work4/main-image.jpg" alt="" loading="lazy">
+                        <img src="works/img/work4/algorithm.jpg" alt="" loading="lazy">
+                        <img src="works/img/work4/system-architecture.jpg" alt="" loading="lazy">
+                    </div>
                     <span class="cascade__num">№ 04</span>
                     <span class="cascade__year">2026</span>
                     <span class="cascade__veil"></span>
@@ -419,7 +427,12 @@
 
             <a class="cascade__item" href="works/work3-details.html" data-reveal>
                 <div class="cascade__media">
-                    <img src="works/img/work3/teaser.jpg" alt="">
+                    <div class="cascade__slides" data-slides>
+                        <img class="is-active" src="works/img/work3/teaser.jpg" alt="" loading="lazy">
+                        <img src="works/img/work3/still.jpg" alt="" loading="lazy">
+                        <img src="works/img/work3/workshop1.jpg" alt="" loading="lazy">
+                        <img src="works/img/work3/workshop2.jpg" alt="" loading="lazy">
+                    </div>
                     <span class="cascade__num">№ 03</span>
                     <span class="cascade__year">2024</span>
                     <span class="cascade__veil"></span>
@@ -434,7 +447,12 @@
 
             <a class="cascade__item" href="works/work2-details.html" data-reveal>
                 <div class="cascade__media">
-                    <img src="works/img/work2/systemimage2.jpg" alt="">
+                    <div class="cascade__slides" data-slides>
+                        <img class="is-active" src="works/img/work2/systemimage2.jpg" alt="" loading="lazy">
+                        <img src="works/img/work2/poster.jpg" alt="" loading="lazy">
+                        <img src="works/img/work2/systemimage3.jpg" alt="" loading="lazy">
+                        <img src="works/img/work2/systemoverview.png" alt="" loading="lazy">
+                    </div>
                     <span class="cascade__num">№ 02</span>
                     <span class="cascade__year">2023</span>
                     <span class="cascade__veil"></span>
@@ -449,7 +467,12 @@
 
             <a class="cascade__item" href="works/work1-details.html" data-reveal>
                 <div class="cascade__media">
-                    <img src="works/img/work1/teaser-new.jpg" alt="">
+                    <div class="cascade__slides" data-slides>
+                        <img class="is-active" src="works/img/work1/teaser-new.jpg" alt="" loading="lazy">
+                        <img src="works/img/work1/seed-stage.jpg" alt="" loading="lazy">
+                        <img src="works/img/work1/09338401.jpg" alt="" loading="lazy">
+                        <img src="works/img/work1/12a801fb.jpg" alt="" loading="lazy">
+                    </div>
                     <span class="cascade__num">№ 01</span>
                     <span class="cascade__year">2023</span>
                     <span class="cascade__veil"></span>
@@ -492,7 +515,9 @@
         <span class="chapter__heading-rule"></span>
 
 
-        <!-- ─── GROUP A: International (peer-reviewed) ───────────────── -->
+        <!-- Groups are generated from publications.json by build_publications.py.
+             To edit, change publications.json and push; CI regenerates this block. -->
+        <!-- PUBLICATIONS:AUTO:BEGIN -->
         <div class="ach-group" data-reveal>
             <h3 class="ach-group__title">
                 <span>International Conferences (peer-reviewed)</span>
@@ -507,7 +532,10 @@
                     <div class="ach__body">
                         <p class="ach__title">AdaptiveFly: Bio-Congruent Adaptation for Embodied 3D Locomotion</p>
                         <p class="ach__cite">Kong L., Dechaux A., Yoshida M., <span class="self">Asahi H.</span>, Xu J., Gowrishankar G., Inami M.</p>
-                        <p class="ach__venue">Augmented Humans '26 · 2026</p>
+                        <p class="ach__venue">
+                            Augmented Humans '26 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/AdaptiveFly%20Bio-Congruent%20Adaptation%20for%20Embodied%203D%20Locomotion/3795011.3795050.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
                 <!-- 02 -->
@@ -516,7 +544,10 @@
                     <div class="ach__body">
                         <p class="ach__title">A Design Framework for Virtual Space based on Spectral Relationships</p>
                         <p class="ach__cite">Wang H., <span class="self">Asahi H.</span>, Shao R., Sakurada K., Saito H., Xu J., Kondo K., Tokoro T., Inami M.</p>
-                        <p class="ach__venue">Augmented Humans '26 · 2026</p>
+                        <p class="ach__venue">
+                            Augmented Humans '26 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/A%20Design%20Framework%20for%20Virtual%20Space%20based%20on%20Spectral%20Relationships/3795011.3795060.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
                 <!-- 03 -->
@@ -525,7 +556,10 @@
                     <div class="ach__body">
                         <p class="ach__title">Semantic See-through Goggles: Wearing Linguistic Virtual Reality in (Artificial) Intelligence</p>
                         <p class="ach__cite">Muramoto G., Yasui Y., <span class="self">Asahi H.</span>, Hirose M., Inami M.</p>
-                        <p class="ach__venue">IUI '26 · 2026</p>
+                        <p class="ach__venue">
+                            IUI '26 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/Semantic%20See-through%20Goggles%20Wearing%20Linguistic%20Virtual%20Reality%20in%20%28Artificial%29%20Intelligence/3742413.3789145.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
                 <!-- 04 -->
@@ -536,10 +570,7 @@
                         <p class="ach__cite">Muramoto G., Yasui Y., <span class="self">Asahi H.</span></p>
                         <p class="ach__venue">
                             SIGGRAPH Asia Art Gallery · 2024
-                            <span class="ach__links">
-                                <a href="https://dl.acm.org/doi/10.1145/3680529.3688959" target="_blank" rel="noopener">DOI</a>
-                                <a href="https://www.youtube.com/watch?v=0Wy07jKqhEY" target="_blank" rel="noopener">Video</a>
-                            </span>
+                            <span class="ach__links"><a href="publications_pdfs/Semantic%20See-through%20Goggles%20Linguistic%20Virtual%20Reality%20in%20%28Artificial%29%20Intelligence/3680529.3688959.pdf" target="_blank" rel="noopener">PDF</a><a href="https://www.youtube.com/watch?v=0Wy07jKqhEY" target="_blank" rel="noopener">Video</a></span>
                         </p>
                     </div>
                 </li>
@@ -551,10 +582,7 @@
                         <p class="ach__cite">Yoshida T., Watanabe T., <span class="self">Asahi H.</span>, Rin K., Kozuka H., Hirose M., Inami M.</p>
                         <p class="ach__venue">
                             SIGGRAPH Asia Emerging Technologies · 2023
-                            <span class="ach__links">
-                                <a href="https://dl.acm.org/doi/10.1145/3610541.3614587" target="_blank" rel="noopener">DOI</a>
-                                <a href="https://www.youtube.com/watch?v=zNszz4TDAnI" target="_blank" rel="noopener">Video</a>
-                            </span>
+                            <span class="ach__links"><a href="publications_pdfs/ForceField%20Visualizing%20Intermaterial%20Interaction%20through%20Floor%20and%20Depth%20Sensing/3610541.3614587.pdf" target="_blank" rel="noopener">PDF</a><a href="https://www.youtube.com/watch?v=zNszz4TDAnI" target="_blank" rel="noopener">Video</a></span>
                         </p>
                     </div>
                 </li>
@@ -562,43 +590,99 @@
         </div>
 
 
-        <!-- ─── GROUP B: Domestic Conferences  ───────────────────────── -->
         <div class="ach-group" data-reveal>
             <h3 class="ach-group__title">
                 <span>Domestic Conferences</span>
                 <span class="jp">国内学会発表</span>
-                <span class="count">6 items</span>
+                <span class="count">10 items</span>
             </h3>
 
             <ol class="ach-list" start="6" style="counter-reset: ach 5;">
                 <!-- 06 -->
                 <li>
-                    <span class="ach__type">Oral <span class="jp">口頭</span></span>
+                    <span class="ach__type">Oral &amp; Poster <span class="jp">口頭・ポスター</span></span>
                     <div class="ach__body">
-                        <p class="ach__title">Designing Transparent Control via Bio-Congruent Adaptation for Embodied 3D Locomotion</p>
-                        <p class="ach__cite">Kong L., <span class="self">Asahi H.</span>, et al.</p>
-                        <p class="ach__venue">WISS 2025</p>
+                        <p class="ach__title">非対称振動による牽引力錯覚を用いた投擲フォーム矯正支援に関する研究</p>
+                        <p class="ach__cite">齋藤海風, <span class="self">旭博佑</span>, 齊藤寛人, 前川和純, 櫻田国治, 稲見昌彦</p>
+                        <p class="ach__venue">
+                            第31回 バーチャルリアリティ学会大会 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/%E9%9D%9E%E5%AF%BE%E7%A7%B0%E6%8C%AF%E5%8B%95%E3%81%AB%E3%82%88%E3%82%8B%E7%89%BD%E5%BC%95%E5%8A%9B%E9%8C%AF%E8%A6%9A%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E6%8A%95%E6%93%B2%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E7%9F%AF%E6%AD%A3%E6%94%AF%E6%8F%B4%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6/2G-27.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
                 <!-- 07 -->
                 <li>
                     <span class="ach__type">Oral &amp; Poster <span class="jp">口頭・ポスター</span></span>
                     <div class="ach__body">
-                        <p class="ach__title">歩行時の上肢運動を用いた身体表象の変容技術に関する研究</p>
-                        <p class="ach__cite"><span class="self">旭博佑</span>, 齊藤寛人, 櫻田国治, 前川和純, 門内靖明, 稲見昌彦</p>
-                        <p class="ach__venue">第30回 バーチャルリアリティ学会大会 · 2025</p>
+                        <p class="ach__title">腕部への非対称振動による牽引力提示を用いた変形感覚の生起に関する研究</p>
+                        <p class="ach__cite"><span class="self">旭博佑</span>, 廣瀬雅治, 高下修聡, 石田一真, 范嘉安, 稲見昌彦</p>
+                        <p class="ach__venue">
+                            第31回 バーチャルリアリティ学会大会 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/%E8%85%95%E9%83%A8%E3%81%B8%E3%81%AE%E9%9D%9E%E5%AF%BE%E7%A7%B0%E6%8C%AF%E5%8B%95%E3%81%AB%E3%82%88%E3%82%8B%E7%89%BD%E5%BC%95%E5%8A%9B%E6%8F%90%E7%A4%BA%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E5%A4%89%E5%BD%A2%E6%84%9F%E8%A6%9A%E3%81%AE%E7%94%9F%E8%B5%B7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6/4A2-08.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
                 <!-- 08 -->
+                <li>
+                    <span class="ach__type">Oral &amp; Poster <span class="jp">口頭・ポスター</span></span>
+                    <div class="ach__body">
+                        <p class="ach__title">緊張性振動反射を用いた身体の切り替え時における姿勢の引き継ぎに関する研究</p>
+                        <p class="ach__cite">下村結, <span class="self">旭博佑</span>, 高下修聡, 櫻田国治, 稲見昌彦</p>
+                        <p class="ach__venue">
+                            第31回 バーチャルリアリティ学会大会 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/%E7%B7%8A%E5%BC%B5%E6%80%A7%E6%8C%AF%E5%8B%95%E5%8F%8D%E5%B0%84%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E8%BA%AB%E4%BD%93%E3%81%AE%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E6%99%82%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A7%BF%E5%8B%A2%E3%81%AE%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%8E%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6/4F1-02.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
+                    </div>
+                </li>
+                <!-- 09 -->
+                <li>
+                    <span class="ach__type">Oral &amp; Poster <span class="jp">口頭・ポスター</span></span>
+                    <div class="ach__body">
+                        <p class="ach__title">操作対象切り替え時の運動の不連続性を補償するマルチタスク支援システム</p>
+                        <p class="ach__cite">高下修聡, <span class="self">旭博佑</span>, 前川和純, 稲見昌彦</p>
+                        <p class="ach__venue">
+                            第31回 バーチャルリアリティ学会大会 · 2026
+                            <span class="ach__links"><a href="publications_pdfs/%E6%93%8D%E4%BD%9C%E5%AF%BE%E8%B1%A1%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E6%99%82%E3%81%AE%E9%81%8B%E5%8B%95%E3%81%AE%E4%B8%8D%E9%80%A3%E7%B6%9A%E6%80%A7%E3%82%92%E8%A3%9C%E5%84%9F%E3%81%99%E3%82%8B%E3%83%9E%E3%83%AB%E3%83%81%E3%82%BF%E3%82%B9%E3%82%AF%E6%94%AF%E6%8F%B4%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/2F1-11.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
+                    </div>
+                </li>
+                <!-- 10 -->
+                <li>
+                    <span class="ach__type">Oral <span class="jp">口頭</span></span>
+                    <div class="ach__body">
+                        <p class="ach__title">Designing Transparent Control via Bio-Congruent Adaptation for Embodied 3D Locomotion</p>
+                        <p class="ach__cite">Kong L., <span class="self">Asahi H.</span>, et al.</p>
+                        <p class="ach__venue">
+                            WISS · 2025
+                            <span class="ach__links"><a href="publications_pdfs/Designing%20Transparent%20Control%20via%20Bio-Congruent%20Adaptation%20for%20Embodied%203D%20Locomotion/3-C12.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
+                    </div>
+                </li>
+                <!-- 11 -->
+                <li>
+                    <span class="ach__type">Oral &amp; Poster <span class="jp">口頭・ポスター</span></span>
+                    <div class="ach__body">
+                        <p class="ach__title">歩行時の上肢運動を用いた身体表象の変容技術に関する研究</p>
+                        <p class="ach__cite"><span class="self">旭博佑</span>, 齊藤寛人, 櫻田国治, 前川和純, 門内靖明, 稲見昌彦</p>
+                        <p class="ach__venue">
+                            第30回 バーチャルリアリティ学会大会 · 2025
+                            <span class="ach__links"><a href="publications_pdfs/%E6%AD%A9%E8%A1%8C%E6%99%82%E3%81%AE%E4%B8%8A%E8%82%A2%E9%81%8B%E5%8B%95%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E8%BA%AB%E4%BD%93%E8%A1%A8%E8%B1%A1%E3%81%AE%E5%A4%89%E5%AE%B9%E6%8A%80%E8%A1%93%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6/VRSJ2025_BodyWidth_Change.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
+                    </div>
+                </li>
+                <!-- 12 -->
                 <li>
                     <span class="ach__type">Oral &amp; Demo <span class="jp">口頭・展示</span></span>
                     <div class="ach__body">
                         <p class="ach__title">身体運動周期を用いた没入型ロコモーションインターフェースの検討</p>
                         <p class="ach__cite"><span class="self">旭博佑</span>, 高下修聡, 齊藤寛人, 前川和純, 門内靖明, 稲見昌彦</p>
-                        <p class="ach__venue">第71回 EC研究発表会 · 2024</p>
+                        <p class="ach__venue">
+                            第71回 EC研究発表会 · 2024
+                            <span class="ach__links"><a href="publications_pdfs/%E8%BA%AB%E4%BD%93%E9%81%8B%E5%8B%95%E5%91%A8%E6%9C%9F%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E6%B2%A1%E5%85%A5%E5%9E%8B%E3%83%AD%E3%82%B3%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E3%81%AE%E6%A4%9C%E8%A8%8E/71thEC2024.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
-                <!-- 09 -->
+                <!-- 13 -->
                 <li>
                     <span class="ach__type">Oral <span class="jp">口頭</span></span>
                     <div class="ach__body">
@@ -607,29 +691,34 @@
                         <p class="ach__venue">2024年度 精密工学会春季大会学術講演会 · 2024</p>
                     </div>
                 </li>
-                <!-- 10 -->
+                <!-- 14 -->
                 <li>
                     <span class="ach__type">Demo <span class="jp">展示</span></span>
                     <div class="ach__body">
                         <p class="ach__title">聖剣を継ぐ者 — 集中の証明</p>
                         <p class="ach__cite">園山遼馬, <span class="self">旭博佑</span>, 正田千宙, 小谷七海</p>
-                        <p class="ach__venue">第28回 バーチャルリアリティ学会大会 · 2023</p>
+                        <p class="ach__venue">
+                            第28回 バーチャルリアリティ学会大会 · 2023
+                            <span class="ach__links"><a href="publications_pdfs/%E8%81%96%E5%89%A3%E3%82%92%E7%B6%99%E3%81%90%E8%80%85%20%E2%80%94%20%E9%9B%86%E4%B8%AD%E3%81%AE%E8%A8%BC%E6%98%8E/IVRC-03.pdf" target="_blank" rel="noopener">PDF</a><a href="https://youtu.be/n8j5po9vFQg" target="_blank" rel="noopener">Video</a></span>
+                        </p>
                     </div>
                 </li>
-                <!-- 11 -->
+                <!-- 15 -->
                 <li>
                     <span class="ach__type">Oral <span class="jp">口頭</span></span>
                     <div class="ach__body">
                         <p class="ach__title">腹腔鏡下縫合手技の解析に向けた針の把持姿勢計測システムの開発と検証</p>
                         <p class="ach__cite"><span class="self">旭博佑</span>, Jiahe Chen, Kenzo Yamamoto, 原一晃, 富井直輝, 中川桂一, 佐久間一郎, 小林英津子</p>
-                        <p class="ach__venue">第32回 ライフサポート学会フロンティア講演会 · 2023</p>
+                        <p class="ach__venue">
+                            第32回 ライフサポート学会フロンティア講演会 · 2023
+                            <span class="ach__links"><a href="publications_pdfs/%E8%85%B9%E8%85%94%E9%8F%A1%E4%B8%8B%E7%B8%AB%E5%90%88%E6%89%8B%E6%8A%80%E3%81%AE%E8%A7%A3%E6%9E%90%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E9%87%9D%E3%81%AE%E6%8A%8A%E6%8C%81%E5%A7%BF%E5%8B%A2%E8%A8%88%E6%B8%AC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E9%96%8B%E7%99%BA%E3%81%A8%E6%A4%9C%E8%A8%BC/%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E6%8A%84%E9%8C%B2_%E6%97%AD%E5%8D%9A%E4%BD%91.pdf" target="_blank" rel="noopener">PDF</a></span>
+                        </p>
                     </div>
                 </li>
             </ol>
         </div>
 
 
-        <!-- ─── GROUP C: Awards ──────────────────────────────────────── -->
         <div class="ach-group" data-reveal>
             <h3 class="ach-group__title">
                 <span>Awards</span>
@@ -637,8 +726,8 @@
                 <span class="count">4 items</span>
             </h3>
 
-            <ol class="ach-list" start="12" style="counter-reset: ach 11;">
-                <!-- 12 -->
+            <ol class="ach-list" start="16" style="counter-reset: ach 15;">
+                <!-- 16 -->
                 <li>
                     <span class="ach__type">Award <span class="jp">受賞</span></span>
                     <div class="ach__body">
@@ -647,7 +736,7 @@
                         <p class="ach__venue">Augmented Humans '26 · 2026</p>
                     </div>
                 </li>
-                <!-- 13 -->
+                <!-- 17 -->
                 <li>
                     <span class="ach__type">Award <span class="jp">受賞</span></span>
                     <div class="ach__body">
@@ -659,7 +748,7 @@
                         </p>
                     </div>
                 </li>
-                <!-- 14 -->
+                <!-- 18 -->
                 <li>
                     <span class="ach__type">Award <span class="jp">受賞</span></span>
                     <div class="ach__body">
@@ -671,7 +760,7 @@
                         </p>
                     </div>
                 </li>
-                <!-- 15 -->
+                <!-- 19 -->
                 <li>
                     <span class="ach__type">Award <span class="jp">受賞</span></span>
                     <div class="ach__body">
@@ -687,7 +776,6 @@
         </div>
 
 
-        <!-- ─── GROUP D: Other Activities  ───────────────────────────── -->
         <div class="ach-group" data-reveal>
             <h3 class="ach-group__title">
                 <span>Other Activities</span>
@@ -695,8 +783,8 @@
                 <span class="count">3 items</span>
             </h3>
 
-            <ol class="ach-list" start="16" style="counter-reset: ach 15;">
-                <!-- 16 -->
+            <ol class="ach-list" start="20" style="counter-reset: ach 19;">
+                <!-- 20 -->
                 <li>
                     <span class="ach__type">Exhibition <span class="jp">展示</span></span>
                     <div class="ach__body">
@@ -705,7 +793,7 @@
                         <p class="ach__venue">SCIENCE AGORA · 2023</p>
                     </div>
                 </li>
-                <!-- 17 -->
+                <!-- 21 -->
                 <li>
                     <span class="ach__type">Fellowship <span class="jp">フェロー</span></span>
                     <div class="ach__body">
@@ -713,7 +801,7 @@
                         <p class="ach__venue">The University of Tokyo · 2025.04 – 2027.03</p>
                     </div>
                 </li>
-                <!-- 18 -->
+                <!-- 22 -->
                 <li>
                     <span class="ach__type">Fellowship <span class="jp">フェロー</span></span>
                     <div class="ach__body">
@@ -723,6 +811,7 @@
                 </li>
             </ol>
         </div>
+<!-- PUBLICATIONS:AUTO:END -->
 
     </section>
 
@@ -830,8 +919,8 @@
                 <span class="contact-row__value">facebook.com<span class="handle">/hiro.asahi.37</span></span>
             </a>
 
-            <!-- CV -->
-            <a class="contact-row" href="CV_template.pdf" target="_blank" rel="noopener">
+            <!-- CV — auto-generated from profile.json + publications.json by tools/build_cv.py -->
+            <a class="contact-row" href="cv.pdf" target="_blank" rel="noopener">
                 <span class="contact-row__icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/>
@@ -841,7 +930,7 @@
                     </svg>
                 </span>
                 <span class="contact-row__label">CV <span class="jp">履歴書</span></span>
-                <span class="contact-row__value">CV_template.pdf</span>
+                <span class="contact-row__value">cv.pdf</span>
             </a>
 
         </div>

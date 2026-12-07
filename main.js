@@ -40,6 +40,24 @@
     }, 7000);
 })();
 
+// ---------- Works cascade: per-card image slideshow ----------
+(() => {
+    const groups = document.querySelectorAll('.cascade__slides[data-slides]');
+    if (!groups.length) return;
+    groups.forEach((group, cardIdx) => {
+        const imgs = group.querySelectorAll('img');
+        if (imgs.length < 2) return;
+        let i = 0;
+        setTimeout(() => {
+            setInterval(() => {
+                imgs[i].classList.remove('is-active');
+                i = (i + 1) % imgs.length;
+                imgs[i].classList.add('is-active');
+            }, 4000);
+        }, cardIdx * 900);
+    });
+})();
+
 // ---------- News card: expand/collapse ----------
 (() => {
     const card = document.querySelector('.news-card');
@@ -68,20 +86,79 @@
     });
 })();
 
-// ---------- Detail page: lightbox ----------
+// ---------- Detail page: lightbox with arrow navigation ----------
+// Used on works/workN-details.html. Every image with [data-lightbox]
+// becomes a thumbnail; clicking one opens the lightbox at that image
+// and ArrowLeft / ArrowRight (or the on-screen chevrons) walk through
+// the full set with wrap-around.
 (() => {
     const lb = document.querySelector('.lightbox');
     if (!lb) return;
     const lbImg = lb.querySelector('img');
-    document.querySelectorAll('[data-lightbox]').forEach(img => {
-        img.addEventListener('click', () => {
-            lbImg.src = img.src;
-            lb.classList.add('is-open');
-        });
+    const thumbs = Array.from(document.querySelectorAll('[data-lightbox]'));
+    if (!thumbs.length) return;
+
+    // Lazily add the prev / next / counter chrome if the page's lightbox
+    // markup predates the arrow version
+    let lbPrev = lb.querySelector('.lightbox__nav--prev');
+    let lbNext = lb.querySelector('.lightbox__nav--next');
+    let lbCount = lb.querySelector('.lightbox__counter');
+    if (!lbPrev) {
+        lbPrev = document.createElement('button');
+        lbPrev.type = 'button';
+        lbPrev.className = 'lightbox__nav lightbox__nav--prev';
+        lbPrev.setAttribute('aria-label', 'Previous photo');
+        lbPrev.textContent = '‹';
+        lb.appendChild(lbPrev);
+    }
+    if (!lbNext) {
+        lbNext = document.createElement('button');
+        lbNext.type = 'button';
+        lbNext.className = 'lightbox__nav lightbox__nav--next';
+        lbNext.setAttribute('aria-label', 'Next photo');
+        lbNext.textContent = '›';
+        lb.appendChild(lbNext);
+    }
+    if (!lbCount) {
+        lbCount = document.createElement('span');
+        lbCount.className = 'lightbox__counter';
+        lbCount.setAttribute('aria-hidden', 'true');
+        lb.appendChild(lbCount);
+    }
+
+    const photos = thumbs.map(t => ({
+        src: t.getAttribute('src'),
+        alt: t.getAttribute('alt') || '',
+    }));
+    let idx = 0;
+
+    const show = () => {
+        const p = photos[idx];
+        lbImg.src = p.src;
+        lbImg.alt = p.alt;
+        lbCount.textContent = `${idx + 1} / ${photos.length}`;
+        const multi = photos.length > 1;
+        lbPrev.hidden = !multi;
+        lbNext.hidden = !multi;
+        lbCount.hidden = !multi;
+    };
+    const nav = (delta) => {
+        idx = (idx + delta + photos.length) % photos.length;
+        show();
+    };
+
+    thumbs.forEach((t, i) => {
+        t.addEventListener('click', () => { idx = i; show(); lb.classList.add('is-open'); });
     });
+    lbPrev.addEventListener('click', (e) => { e.stopPropagation(); nav(-1); });
+    lbNext.addEventListener('click', (e) => { e.stopPropagation(); nav( 1); });
+    lbImg.addEventListener('click', (e) => e.stopPropagation());
     lb.addEventListener('click', () => lb.classList.remove('is-open'));
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') lb.classList.remove('is-open');
+        if (!lb.classList.contains('is-open')) return;
+        if (e.key === 'Escape')          lb.classList.remove('is-open');
+        else if (e.key === 'ArrowRight') nav( 1);
+        else if (e.key === 'ArrowLeft')  nav(-1);
     });
 })();
 
@@ -165,6 +242,48 @@
         });
     }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
     els.forEach(el => io.observe(el));
+})();
+
+// ---------- Abstract language switch (EN ↔ JP) ----------
+// On a Works detail page: the abstract has both languages in the DOM and a
+// small `EN / JP` toggle. Choice persists in localStorage so visitors who
+// prefer Japanese don't have to switch on every page.
+(() => {
+    const containers = document.querySelectorAll('[data-lang-container]');
+    if (!containers.length) return;
+
+    const STORAGE_KEY = 'abstract-lang';
+    const defaultLang = (navigator.language || 'en').toLowerCase().startsWith('ja') ? 'jp' : 'en';
+    let lang = localStorage.getItem(STORAGE_KEY) || defaultLang;
+
+    const applyLang = () => {
+        containers.forEach(container => {
+            // If this container has no JP block, force EN
+            const hasJp = container.querySelector('[data-lang="jp"].detail-abstract__text');
+            const effective = hasJp ? lang : 'en';
+            container.querySelectorAll('[data-lang]').forEach(el => {
+                if (el.classList.contains('lang-switch')) return;      // the button itself
+                if (el.parentElement && el.parentElement.classList.contains('lang-switch')) {
+                    el.classList.toggle('is-active', el.dataset.lang === effective);
+                    return;
+                }
+                el.hidden = el.dataset.lang !== effective;
+            });
+            container.querySelectorAll('.lang-switch').forEach(btn => {
+                btn.hidden = !hasJp;
+            });
+        });
+    };
+
+    document.querySelectorAll('.lang-switch').forEach(btn => {
+        btn.addEventListener('click', () => {
+            lang = (lang === 'en') ? 'jp' : 'en';
+            localStorage.setItem(STORAGE_KEY, lang);
+            applyLang();
+        });
+    });
+
+    applyLang();
 })();
 
 // ---------- Lite YouTube embed (click to play) ----------
