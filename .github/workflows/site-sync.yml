@@ -1,0 +1,46 @@
+name: Site text sync
+
+# Regenerate the profile / career / research text of index.html (and the
+# Career block of llms-full.txt) from profile.json whenever it changes.
+on:
+  push:
+    paths:
+      - "profile.json"
+      - "tools/build_site.py"
+      - ".github/workflows/site-sync.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: site-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build site text
+        run: python tools/build_site.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html llms-full.txt 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "site: regenerate text from profile.json"
+          git pull --rebase --autostash origin main
+          git push origin main

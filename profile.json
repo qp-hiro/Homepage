@@ -1,5 +1,5 @@
 {
-  "_comment": "Source of truth for the CV. Edit this file (and publications.json) and push; build_cv.py regenerates cv.pdf and cv.md.",
+  "_comment": "Source of truth for the CV AND the homepage text. Edit this file (and publications.json) and push; build_cv.py regenerates cv.pdf/cv.md and build_site.py regenerates the profile/career/research parts of index.html. Homepage-only text lives under \"site\".",
   "name": {
     "en": "Hirosuke Asahi",
     "jp": "旭 博佑"
@@ -31,6 +31,7 @@
       "degree_en": "Doctoral course, Advanced Interdisciplinary Studies",
       "institution_en": "The University of Tokyo",
       "degree_jp": "東京大学大学院 先端学際工学専攻 博士課程",
+      "site_en": "D.S. Advanced Interdisciplinary Studies, The University of Tokyo",
       "tag": "Doctorate"
     },
     {
@@ -77,9 +78,42 @@
   "languages": [
     { "name": "Japanese", "name_jp": "日本語", "level": "Native" },
     { "name": "English", "name_jp": "英語", "level": "Fluent" },
-    { "name": "Chinese", "name_jp": "中国語", "level": "Intermediate" },
-    { "name": "Spanish", "name_jp": "スペイン語", "level": "Basic" }
+    { "name": "Chinese", "name_jp": "中国語", "level": "Fluent" },
+    { "name": "Spanish", "name_jp": "スペイン語", "level": "Beginner" }
   ],
+  "site": {
+    "_comment": "Homepage (index.html) text. Edit here and push — tools/build_site.py rewrites the SITE:AUTO blocks in index.html (and the Career block in llms-full.txt). Career / Fellowship / Skills above are shared with the CV. Inline HTML such as <strong> is allowed in these fields.",
+    "hero_lede": {
+      "en": "Affiliated with <strong>The University of Tokyo, RCAST</strong>. My research intervenes in human bodily sensation and movement — redesigning them to give rise to new kinds of experience.",
+      "jp": "東京大学 先端科学技術研究センター在籍。人の身体感覚や運動に介入し、それらを再設計することで新しい体験を生み出すことを目指し、研究を行っています。"
+    },
+    "news_updated": "2026.12",
+    "photo": {
+      "url": "https://lh3.googleusercontent.com/d/1GTpYUJ_NdsnJzY2ve9UzmGkVJUuHMBhq=w1600?v=2",
+      "caption": "2025 · Tokyo"
+    },
+    "intro": {
+      "en": "Born 2000 in Fukuoka, Japan. Spent his childhood across Japan and China. Studied in the Faculty of Engineering at The University of Tokyo, continued through the Graduate School of Information Science and Technology, and is currently a doctoral student in Advanced Interdisciplinary Studies at UTokyo, RCAST.",
+      "jp": "2000年福岡県福岡市生まれ。幼少期を日中の両国で過ごす。東京大学工学部を卒業後、同大学院情報理工学系研究科を経て、現在は先端学際工学専攻の博士課程に在籍。"
+    },
+    "facts": [
+      { "key_en": "Name", "key_jp": "氏名", "val_en": "Hirosuke Asahi", "val_jp": "旭 博佑（あさひ ひろすけ）" },
+      { "key_en": "Affiliation", "key_jp": "所属", "val_en": "The University of Tokyo · RCAST", "val_jp": "東京大学 先端科学技術研究センター" },
+      { "key_en": "Position", "key_jp": "職位", "val_en": "Doctoral Student, 1st year", "val_jp": "博士課程 1年" },
+      { "key_en": "Field", "key_jp": "研究分野", "val_en": "Information Somatics · HCI · VR · Robotics", "val_jp": "情報身体学・HCI・VR・ロボティクス" },
+      { "key_en": "Based in", "key_jp": "拠点", "val_en": "Tokyo, Japan", "val_jp": "東京" },
+      { "key_en": "Languages", "key_jp": "言語", "val_en": "English · 日本語 (native) · 中文 · Español" },
+      { "key_en": "Email", "key_jp": "連絡先", "val_en": "@email" }
+    ],
+    "research_paragraphs": [
+      { "en": "My work spans a wide range of related fields — <strong>VR / AR</strong>, <strong>robotics</strong>, <strong>haptics</strong>, <strong>biomechanics</strong>, <strong>motor learning</strong>, and <strong>AI</strong>." },
+      {
+        "en": "Through implementations and exhibitions, I take up the question: how does an extended body reshape perception and action?",
+        "jp": "VR/AR, ロボティクス, ハプティクス, バイオメカニクス, 運動学習, AIなど、関連領域は多岐に渡る。拡張された身体が、知覚や行為をいかに変えるのかという問いに、実装・展示を通じて取り組んでいます。"
+      }
+    ],
+    "language_chips": ["English", "日本語", "中文", "Español"]
+  },
   "links": [
     { "name": "Google Scholar", "url": "https://scholar.google.com/citations?hl=ja&user=YPA6TZ4AAAAJ" },
     { "name": "GitHub", "url": "https://github.com/qp-hiro" },

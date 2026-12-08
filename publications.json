@@ -7,6 +7,27 @@
       "title_jp": "国際学会・会議での発表（査読あり）",
       "items": [
         {
+          "type_en": "Demo",
+          "type_jp": "展示",
+          "title": "Arm Materializer: Dynamic Pseudo-Attraction for Modulating Perceived Arm Material",
+          "authors": "**Asahi H.**, Hirose M., Ishida K., Fan C., Takashita S., Inami M.",
+          "venue": "SIGGRAPH Asia Emerging Technologies",
+          "year": "2026.12",
+          "files_dir": "Arm Materializer Dynamic Pseudo-Attraction for Modulating Perceived Arm Material",
+          "links": [
+            { "text": "Video", "url": "https://www.youtube.com/watch?v=UXGYeMxLnco" }
+          ]
+        },
+        {
+          "type_en": "Demo",
+          "type_jp": "展示",
+          "title": "Armonii Sway: Wearable Robotic Arms Guided by Natural Body Motion",
+          "authors": "Fan C., Zhou H., Maekawa A., Sasaki T., Xu J., **Asahi H.**, Shimobayashi H., Inami M.",
+          "venue": "SIGGRAPH Asia Emerging Technologies",
+          "year": "2026.12",
+          "files_dir": "Armonii Sway Wearable Robotic Arms Guided by Natural Body Motion"
+        },
+        {
           "type_en": "Oral",
           "type_jp": "口頭",
           "title": "AdaptiveFly: Bio-Congruent Adaptation for Embodied 3D Locomotion",

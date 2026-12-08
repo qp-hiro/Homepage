@@ -6,7 +6,7 @@ Research Center for Advanced Science and Technology (RCAST), The University of T
 
 [hirosuke.asahi@star.rcast.u-tokyo.ac.jp](mailto:hirosuke.asahi@star.rcast.u-tokyo.ac.jp) / [hirosuke2000@outlook.jp](mailto:hirosuke2000@outlook.jp) · [https://qp-hiro.github.io/Homepage/](https://qp-hiro.github.io/Homepage/)
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-08*
 
 ## Research Interests
 
@@ -36,11 +36,13 @@ My research intervenes in human bodily sensation and movement — redesigning th
 
 ### International Conferences (peer-reviewed)
 
-1. **AdaptiveFly: Bio-Congruent Adaptation for Embodied 3D Locomotion** — Kong L., Dechaux A., Yoshida M., **Asahi H.**, Xu J., Gowrishankar G., Inami M. — Augmented Humans '26, 2026 (Oral) — [PDF](publications_pdfs/AdaptiveFly%20Bio-Congruent%20Adaptation%20for%20Embodied%203D%20Locomotion/3795011.3795050.pdf)
-2. **A Design Framework for Virtual Space based on Spectral Relationships** — Wang H., **Asahi H.**, Shao R., Sakurada K., Saito H., Xu J., Kondo K., Tokoro T., Inami M. — Augmented Humans '26, 2026 (Oral) — [PDF](publications_pdfs/A%20Design%20Framework%20for%20Virtual%20Space%20based%20on%20Spectral%20Relationships/3795011.3795060.pdf)
-3. **Semantic See-through Goggles: Wearing Linguistic Virtual Reality in (Artificial) Intelligence** — Muramoto G., Yasui Y., **Asahi H.**, Hirose M., Inami M. — IUI '26, 2026 (Oral) — [PDF](publications_pdfs/Semantic%20See-through%20Goggles%20Wearing%20Linguistic%20Virtual%20Reality%20in%20%28Artificial%29%20Intelligence/3742413.3789145.pdf)
-4. **Semantic See-through Goggles** — Muramoto G., Yasui Y., **Asahi H.** — SIGGRAPH Asia Art Gallery, 2024 (Demo) — [PDF](publications_pdfs/Semantic%20See-through%20Goggles%20Linguistic%20Virtual%20Reality%20in%20%28Artificial%29%20Intelligence/3680529.3688959.pdf) — [Video](https://www.youtube.com/watch?v=0Wy07jKqhEY)
-5. **ForceField: Visualizing Intermaterial Interaction through Floor and Depth Sensing** — Yoshida T., Watanabe T., **Asahi H.**, Rin K., Kozuka H., Hirose M., Inami M. — SIGGRAPH Asia Emerging Technologies, 2023 (Demo) — [PDF](publications_pdfs/ForceField%20Visualizing%20Intermaterial%20Interaction%20through%20Floor%20and%20Depth%20Sensing/3610541.3614587.pdf) — [Video](https://www.youtube.com/watch?v=zNszz4TDAnI)
+1. **Arm Materializer: Dynamic Pseudo-Attraction for Modulating Perceived Arm Material** — **Asahi H.**, Hirose M., Ishida K., Fan C., Takashita S., Inami M. — SIGGRAPH Asia Emerging Technologies, 2026.12 (Demo) — [PDF](publications_pdfs/Arm%20Materializer%20Dynamic%20Pseudo-Attraction%20for%20Modulating%20Perceived%20Arm%20Material/3829251.3839409.pdf) — [Video](https://www.youtube.com/watch?v=UXGYeMxLnco)
+2. **Armonii Sway: Wearable Robotic Arms Guided by Natural Body Motion** — Fan C., Zhou H., Maekawa A., Sasaki T., Xu J., **Asahi H.**, Shimobayashi H., Inami M. — SIGGRAPH Asia Emerging Technologies, 2026.12 (Demo) — [PDF](publications_pdfs/Armonii%20Sway%20Wearable%20Robotic%20Arms%20Guided%20by%20Natural%20Body%20Motion/3829251.3839412.pdf)
+3. **AdaptiveFly: Bio-Congruent Adaptation for Embodied 3D Locomotion** — Kong L., Dechaux A., Yoshida M., **Asahi H.**, Xu J., Gowrishankar G., Inami M. — Augmented Humans '26, 2026 (Oral) — [PDF](publications_pdfs/AdaptiveFly%20Bio-Congruent%20Adaptation%20for%20Embodied%203D%20Locomotion/3795011.3795050.pdf)
+4. **A Design Framework for Virtual Space based on Spectral Relationships** — Wang H., **Asahi H.**, Shao R., Sakurada K., Saito H., Xu J., Kondo K., Tokoro T., Inami M. — Augmented Humans '26, 2026 (Oral) — [PDF](publications_pdfs/A%20Design%20Framework%20for%20Virtual%20Space%20based%20on%20Spectral%20Relationships/3795011.3795060.pdf)
+5. **Semantic See-through Goggles: Wearing Linguistic Virtual Reality in (Artificial) Intelligence** — Muramoto G., Yasui Y., **Asahi H.**, Hirose M., Inami M. — IUI '26, 2026 (Oral) — [PDF](publications_pdfs/Semantic%20See-through%20Goggles%20Wearing%20Linguistic%20Virtual%20Reality%20in%20%28Artificial%29%20Intelligence/3742413.3789145.pdf)
+6. **Semantic See-through Goggles** — Muramoto G., Yasui Y., **Asahi H.** — SIGGRAPH Asia Art Gallery, 2024 (Demo) — [PDF](publications_pdfs/Semantic%20See-through%20Goggles%20Linguistic%20Virtual%20Reality%20in%20%28Artificial%29%20Intelligence/3680529.3688959.pdf) — [Video](https://www.youtube.com/watch?v=0Wy07jKqhEY)
+7. **ForceField: Visualizing Intermaterial Interaction through Floor and Depth Sensing** — Yoshida T., Watanabe T., **Asahi H.**, Rin K., Kozuka H., Hirose M., Inami M. — SIGGRAPH Asia Emerging Technologies, 2023 (Demo) — [PDF](publications_pdfs/ForceField%20Visualizing%20Intermaterial%20Interaction%20through%20Floor%20and%20Depth%20Sensing/3610541.3614587.pdf) — [Video](https://www.youtube.com/watch?v=zNszz4TDAnI)
 
 ### Preprints
 
@@ -88,8 +90,8 @@ My research intervenes in human bodily sensation and movement — redesigning th
 
 - Japanese: Native
 - English: Fluent
-- Chinese: Intermediate
-- Spanish: Basic
+- Chinese: Fluent
+- Spanish: Beginner
 
 ## Online
 
